@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-20)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`8728604`](https://github.com/stdlib-js/stdlib/commit/87286041c1d6c61990c545336a133360c984d5da) - **refactor:** use `constants/float64/nan` in `stats/base/dists/chi/entropy` [(#17714)](https://github.com/stdlib-js/stdlib/pull/17714) _(by Debojit Dey)_
 -   [`fd6046b`](https://github.com/stdlib-js/stdlib/commit/fd6046b62a6b8286f2b8b7d2f0c4da0825606a5d) - **test:** migrate `stats/base/dists/chi/entropy` to ULP-based assertions [(#14889)](https://github.com/stdlib-js/stdlib/pull/14889) _(by Athan Reines)_
 -   [`5dee19d`](https://github.com/stdlib-js/stdlib/commit/5dee19dbe000c3512c48f5546478b66a41a2a062) - **bench:** use consistent assertions [(#13229)](https://github.com/stdlib-js/stdlib/pull/13229) _(by Philipp Burckhardt)_
 -   [`f59b324`](https://github.com/stdlib-js/stdlib/commit/f59b324c3c652580e17c4c4baae8168faab8af8c) - **docs:** fix typos and copy-paste errors in `stats` TypeScript declarations [(#12482)](https://github.com/stdlib-js/stdlib/pull/12482) _(by Philipp Burckhardt, Athan Reines)_
@@ -28,9 +29,10 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Debojit Dey
 -   Om-A-osc
 -   Philipp Burckhardt
 
